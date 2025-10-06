@@ -1,0 +1,21 @@
+[project]
+name = "scrapysniffer"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "victorcazuriaga",email = "vikktorrv@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "scrapy (>=2.13.3,<3.0.0)",
+    "rnet (>=2.4.2,<3.0.0)",
+    "scrapy-prometheus (>=0.4.4,<0.5.0)",
+    "psycopg2-binary (>=2.9.10,<3.0.0)",
+    "elasticsearch (>=9.1.1,<10.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
